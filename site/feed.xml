@@ -3,7 +3,7 @@
 <channel>
 <title>Jobs IA France</title>
 <description>Offres d'emploi dans les startups IA francaises qui font de la vraie tech</description>
-<lastBuildDate>Mon, 07 Dec 2026 07:15:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:38:45 +0000</lastBuildDate>
 <item>
 <title>Documentation - Bioptimus</title>
 <link>https://docs.bioptimus.com/documentation/introduction</link>
@@ -26,6 +26,12 @@
 <title>Documentation - Bioptimus</title>
 <link>https://docs.bioptimus.com/documentation/introduction</link>
 <description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Spontaneous application - tchek</title>
+<link>https://www.tchek.ai/company/career#spontaneous-application</link>
+<description>Autre | Provence-Alpes-Côte d'Azur</description>
 <category>Autre</category>
 </item>
 <item>
@@ -170,6 +176,78 @@
 <title>Data Transfer Agreement - Flex.ai</title>
 <link>https://www.flex.ai/data-transfer-agreement</link>
 <description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Trouver un job - XXII</title>
+<link>https://www.welcometothejungle.com/fr/get-started/job-title</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Se connecter - XXII</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin?redirect=%2Ffr%2Fcompanies%2Fxxii-group%2Fjobs</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Jobs par type d’entreprise - XXII</title>
+<link>https://www.welcometothejungle.com/fr/pages/offres-par-villes-metiers</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Besoin d'aide ? - XXII</title>
+<link>https://help.welcometothejungle.com/je-suis-candidat</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - XXII</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Besoin d'aide ? - XXII</title>
+<link>https://help.welcometothejungle.com/je-suis-client</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - XXII</title>
+<link>https://myaccount.welcometothejungle.com/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Y aller maintenant / Go to RELEX - IDA</title>
+<link>https://relexsolutions.com</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>IDA SAS Â© 2025 - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Legal terms - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>IDA SAS Â© 2025 - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Support - Pop Sink</title>
+<link>https://www.popsink.com/support</link>
+<description>Autre | Hauts-de-France</description>
 <category>Autre</category>
 </item>
 <item>
@@ -341,34 +419,58 @@
 <category>Autre</category>
 </item>
 <item>
-<title>Y aller maintenant / Go to RELEX - IDA</title>
-<link>https://relexsolutions.com</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
+<title>business intelligence - Adaptive ML</title>
+<link>https://www.adaptive-ml.com/use-case/text-to-sql</link>
+<description>Data | Île-de-France</description>
+<category>Data</category>
+</item>
+<item>
+<title>customer support - Adaptive ML</title>
+<link>https://www.adaptive-ml.com/use-case/customer-support</link>
+<description>Autre | Île-de-France</description>
 <category>Autre</category>
 </item>
 <item>
-<title>IDA SAS Â© 2025 - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
+<title>Trouver un job - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/get-started/job-title</link>
+<description>Autre | Île-de-France</description>
 <category>Autre</category>
 </item>
 <item>
-<title>Legal terms - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
+<title>Se connecter - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin?redirect=%2Ffr%2Fcompanies%2Flucky-cart%2Fjobs</link>
+<description>Autre | Île-de-France</description>
 <category>Autre</category>
 </item>
 <item>
-<title>IDA SAS Â© 2025 - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
+<title>Jobs par type d’entreprise - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/pages/offres-par-villes-metiers</link>
+<description>Autre | Île-de-France</description>
 <category>Autre</category>
 </item>
 <item>
-<title>Spontaneous application - tchek</title>
-<link>https://www.tchek.ai/company/career#spontaneous-application</link>
-<description>Autre | Provence-Alpes-Côte d'Azur</description>
+<title>Besoin d'aide ? - Lucky cart</title>
+<link>https://help.welcometothejungle.com/je-suis-candidat</link>
+<description>Autre | Île-de-France</description>
 <category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Besoin d'aide ? - Lucky cart</title>
+<link>https://help.welcometothejungle.com/je-suis-client</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - Lucky cart</title>
+<link>https://myaccount.welcometothejungle.com/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
 </item>
 <item>
 <title>Welcome to the jungle logo - Heuritech</title>
@@ -501,108 +603,6 @@
 <link>https://www.welcometothejungle.com/en/pages/legal</link>
 <description>Autre | Île-de-France</description>
 <category>Autre</category>
-</item>
-<item>
-<title>Terms of service - Heuritech</title>
-<link>https://www.welcometothejungle.com/en/pages/terms</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Legal center - Heuritech</title>
-<link>https://wttj.notion.site/legal-hub</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Support - Pop Sink</title>
-<link>https://www.popsink.com/support</link>
-<description>Autre | Hauts-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>business intelligence - Adaptive ML</title>
-<link>https://www.adaptive-ml.com/use-case/text-to-sql</link>
-<description>Data | Île-de-France</description>
-<category>Data</category>
-</item>
-<item>
-<title>customer support - Adaptive ML</title>
-<link>https://www.adaptive-ml.com/use-case/customer-support</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>PRODUCTS - Alta Ares</title>
-<link>http://altaares.com/#products</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>PRESENCE - Alta Ares</title>
-<link>http://altaares.com/#presence</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>CAREERS - Alta Ares</title>
-<link>http://altaares.com/careers</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>JOIN THE MISSION - Alta Ares</title>
-<link>http://altaares.com/careers</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>DISCOVER OUR PRODUCTS - Alta Ares</title>
-<link>http://altaares.com/#products</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/x-lock</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/x-lock</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/black-bird</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/aquila</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/gamma-istar</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/pixel-lock</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
-</item>
-<item>
-<title>DISCOVER THE PRODUCT - Alta Ares</title>
-<link>http://altaares.com/products/cyclops</link>
-<description>Product / Design | Île-de-France</description>
-<category>Product / Design</category>
 </item>
 
 </channel>
