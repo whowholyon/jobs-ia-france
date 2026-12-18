@@ -3,7 +3,7 @@
 <channel>
 <title>Jobs IA France</title>
 <description>Offres d'emploi dans les startups IA francaises qui font de la vraie tech</description>
-<lastBuildDate>Fri, 18 Dec 2026 12:17:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:44:13 +0000</lastBuildDate>
 <item>
 <title>Documentation - Bioptimus</title>
 <link>https://docs.bioptimus.com/documentation/introduction</link>
@@ -26,30 +26,6 @@
 <title>Documentation - Bioptimus</title>
 <link>https://docs.bioptimus.com/documentation/introduction</link>
 <description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Y aller maintenant / Go to RELEX - IDA</title>
-<link>https://relexsolutions.com</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
-<category>Autre</category>
-</item>
-<item>
-<title>IDA SAS Â© 2025 - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Legal terms - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
-<category>Autre</category>
-</item>
-<item>
-<title>IDA SAS Â© 2025 - IDA</title>
-<link>https://www.ida.eu/</link>
-<description>Autre | Auvergne-Rhône-Alpes</description>
 <category>Autre</category>
 </item>
 <item>
@@ -401,6 +377,114 @@
 <category>Autre</category>
 </item>
 <item>
+<title>Y aller maintenant / Go to RELEX - IDA</title>
+<link>https://relexsolutions.com</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>IDA SAS Â© 2025 - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Legal terms - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>IDA SAS Â© 2025 - IDA</title>
+<link>https://www.ida.eu/</link>
+<description>Autre | Auvergne-Rhône-Alpes</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Trouver un job - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/get-started/job-title</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Se connecter - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin?redirect=%2Ffr%2Fcompanies%2Flucky-cart%2Fjobs</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Jobs par type d’entreprise - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/pages/offres-par-villes-metiers</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Besoin d'aide ? - Lucky cart</title>
+<link>https://help.welcometothejungle.com/je-suis-candidat</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - Lucky cart</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Besoin d'aide ? - Lucky cart</title>
+<link>https://help.welcometothejungle.com/je-suis-client</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - Lucky cart</title>
+<link>https://myaccount.welcometothejungle.com/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Trouver un job - XXII</title>
+<link>https://www.welcometothejungle.com/fr/get-started/job-title</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Se connecter - XXII</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin?redirect=%2Ffr%2Fcompanies%2Fxxii-group%2Fjobs</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Jobs par type d’entreprise - XXII</title>
+<link>https://www.welcometothejungle.com/fr/pages/offres-par-villes-metiers</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>Besoin d'aide ? - XXII</title>
+<link>https://help.welcometothejungle.com/je-suis-candidat</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - XXII</title>
+<link>https://www.welcometothejungle.com/fr/authenticate/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
+<title>Besoin d'aide ? - XXII</title>
+<link>https://help.welcometothejungle.com/je-suis-client</link>
+<description>Autre | Île-de-France</description>
+<category>Autre</category>
+</item>
+<item>
+<title>J’ai un compte : Connexion - XXII</title>
+<link>https://myaccount.welcometothejungle.com/signin</link>
+<description>IA / ML / Data Science | Île-de-France</description>
+<category>IA / ML / Data Science</category>
+</item>
+<item>
 <title>Welcome to the jungle logo - Heuritech</title>
 <link>https://www.welcometothejungle.com/en/</link>
 <description>Autre | Île-de-France</description>
@@ -517,90 +601,6 @@
 <item>
 <title>Our concept and story - Heuritech</title>
 <link>https://about.welcometothejungle.com/</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>We're hiring - Heuritech</title>
-<link>https://www.welcometothejungle.com/en/companies/wttj</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Legal notice - Heuritech</title>
-<link>https://www.welcometothejungle.com/en/pages/legal</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Terms of service - Heuritech</title>
-<link>https://www.welcometothejungle.com/en/pages/terms</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Legal center - Heuritech</title>
-<link>https://wttj.notion.site/legal-hub</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Trouver un job - Welcome to the Jungle</title>
-<link>https://www.welcometothejungle.com/fr/get-started/job-title</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Découvrir mes matchs - Welcome to the Jungle</title>
-<link>https://www.welcometothejungle.com/fr/authenticate/signup?redirect=%2Ffr%2Fjobs-matches</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>About Us - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/index.html#overview</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>The Firm - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/index.html#overview</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Clients &amp; Partners - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/index.html#clients-partners</link>
-<description>Sales / Business | Île-de-France</description>
-<category>Sales / Business</category>
-</item>
-<item>
-<title>Awards - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/index.html#awards</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Our Team - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/index.html#team</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Solutions - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/solutions.html#strategies</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>Strategies - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/solutions.html#strategies</link>
-<description>Autre | Île-de-France</description>
-<category>Autre</category>
-</item>
-<item>
-<title>AI Technology - Ai For Alpha</title>
-<link>https://www.aiforalpha.com/solutions.html#technology</link>
 <description>Autre | Île-de-France</description>
 <category>Autre</category>
 </item>
